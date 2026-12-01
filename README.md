@@ -6,19 +6,19 @@
 
 [![Chơi trên itch.io](https://img.shields.io/badge/Ch%C6%A1i%20ngay-itch.io-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white)](https://znoywho.itch.io/soi-sung-suc)
 <br>
-![Godot 4.7.2](https://img.shields.io/badge/Godot-4.7.2-478CBF?logo=godotengine&logoColor=white)
-![GDScript](https://img.shields.io/badge/GDScript-355570?logo=godotengine&logoColor=white)
-![WebGL 2](https://img.shields.io/badge/WebGL%202-GL%20Compatibility-990000?logo=webgl&logoColor=white)
-![Nền tảng](https://img.shields.io/badge/N%E1%BB%81n%20t%E1%BA%A3ng-Web%20%C2%B7%20Desktop%20%C2%B7%20Mobile-2ea44f)
-<br>
 ![Thể loại](https://img.shields.io/badge/Th%E1%BB%83%20lo%E1%BA%A1i-Qu%E1%BA%A3n%20l%C3%BD%20qu%C3%A1n%20%2B%20%C4%90%C3%A1nh%20theo%20l%C6%B0%E1%BB%A3t-orange)
-![Pixel art](https://img.shields.io/badge/%C4%90%E1%BB%93%20ho%E1%BA%A1-Pixel%20art%2032%C3%9732-ff69b4)
-![Cảm ứng](https://img.shields.io/badge/C%E1%BA%A3m%20%E1%BB%A9ng-M%C3%A0n%20ngang-8a2be2)
-![Ngôn ngữ](https://img.shields.io/badge/Ng%C3%B4n%20ng%E1%BB%AF-Ti%E1%BA%BFng%20Vi%E1%BB%87t-da251d)
-<br>
-![Đồ án](https://img.shields.io/badge/%C4%90%E1%BB%93%20%C3%A1n-3%20tu%E1%BA%A7n%20%C2%B7%203%20ng%C6%B0%E1%BB%9Di-blueviolet)
-![Commit gần nhất](https://img.shields.io/github/last-commit/Znoywho/HotPot_SUNSUT?label=Commit%20g%E1%BA%A7n%20nh%E1%BA%A5t)
+![WebGL 2](https://img.shields.io/badge/WebGL%202-GL%20Compatibility-990000?logo=webgl&logoColor=white)
 ![PR đã merge](https://img.shields.io/github/issues-pr-closed/Znoywho/HotPot_SUNSUT?label=PR%20%C4%91%C3%A3%20%C4%91%C3%B3ng)
+<br>
+![Nền tảng](https://img.shields.io/badge/N%E1%BB%81n%20t%E1%BA%A3ng-Web%20%C2%B7%20Desktop%20%C2%B7%20Mobile-2ea44f)
+![Đồ án](https://img.shields.io/badge/%C4%90%E1%BB%93%20%C3%A1n-3%20tu%E1%BA%A7n%20%C2%B7%203%20ng%C6%B0%E1%BB%9Di-blueviolet)
+![Cảm ứng](https://img.shields.io/badge/C%E1%BA%A3m%20%E1%BB%A9ng-M%C3%A0n%20ngang-8a2be2)
+![GDScript](https://img.shields.io/badge/GDScript-355570?logo=godotengine&logoColor=white)
+<br>
+![Commit gần nhất](https://img.shields.io/github/last-commit/Znoywho/HotPot_SUNSUT?label=Commit%20g%E1%BA%A7n%20nh%E1%BA%A5t)
+![Pixel art](https://img.shields.io/badge/%C4%90%E1%BB%93%20ho%E1%BA%A1-Pixel%20art%2032%C3%9732-ff69b4)
+![Ngôn ngữ](https://img.shields.io/badge/Ng%C3%B4n%20ng%E1%BB%AF-Ti%E1%BA%BFng%20Vi%E1%BB%87t-da251d)
+![Godot 4.7.2](https://img.shields.io/badge/Godot-4.7.2-478CBF?logo=godotengine&logoColor=white)
 
 <img src="docs/screenshots/main_menu.png" alt="Menu chính" width="100%">
 
@@ -57,28 +57,28 @@ Chơi được bằng chuột trên máy tính và **cảm ứng trên điện t
 
 <table>
   <tr>
-    <td width="50%"><img src="docs/screenshots/hunt_map.png" alt="Chọn bụi cỏ để săn"><p align="center"><b>Sáng:</b> chọn bụi cỏ để săn</p></td>
-    <td width="50%"><img src="docs/screenshots/battle.png" alt="Trận đánh theo lượt"><p align="center"><b>Đánh theo lượt:</b> Cắt thái chém chữ X, số sát thương pixel</p></td>
+    <td width="50%" align="center"><img src="docs/screenshots/hunt_map.png" alt="Sáng: đi săn" width="100%"><br><b>Sáng: đi săn</b><br><sub>Chọn bụi cỏ để săn nguyên liệu</sub></td>
+    <td width="50%" align="center"><img src="docs/screenshots/battle.png" alt="Đánh theo lượt" width="100%"><br><b>Đánh theo lượt</b><br><sub>Vệt chém và số sát thương pixel</sub></td>
   </tr>
   <tr>
-    <td><img src="docs/screenshots/battle_crit.png" alt="Chí mạng"><p align="center"><b>Chí mạng:</b> hitstop, nháy trắng, số vàng</p></td>
-    <td><img src="docs/screenshots/transition_evening.png" alt="Chuyển cảnh chiều tối"><p align="center"><b>Chuyển cảnh:</b> bọt sôi, tên buổi chữ pixel</p></td>
+    <td width="50%" align="center"><img src="docs/screenshots/battle_crit.png" alt="Chí mạng" width="100%"><br><b>Chí mạng</b><br><sub>Khựng hình, nháy trắng, số vàng</sub></td>
+    <td width="50%" align="center"><img src="docs/screenshots/transition_evening.png" alt="Chuyển cảnh" width="100%"><br><b>Chuyển cảnh</b><br><sub>Bầu trời theo giờ, tên buổi chữ pixel</sub></td>
   </tr>
   <tr>
-    <td><img src="docs/screenshots/cook.png" alt="Bếp"><p align="center"><b>Trưa:</b> sơ chế và nấu nước cốt</p></td>
-    <td><img src="docs/screenshots/sell.png" alt="Quán lẩu"><p align="center"><b>Chiều tối:</b> 10 bàn khách, quán có đồ trang trí</p></td>
+    <td width="50%" align="center"><img src="docs/screenshots/cook.png" alt="Trưa: nấu lẩu" width="100%"><br><b>Trưa: nấu lẩu</b><br><sub>Nấu nước cốt trên nhiều bếp</sub></td>
+    <td width="50%" align="center"><img src="docs/screenshots/prep_step.png" alt="Sơ chế" width="100%"><br><b>Sơ chế</b><br><sub>Mini-game chạm, giữ và kéo</sub></td>
   </tr>
   <tr>
-    <td><img src="docs/screenshots/shop.png" alt="Cửa hàng"><p align="center"><b>Cửa hàng</b> 2 nhóm: Quán lẩu / Đi săn</p></td>
-    <td><img src="docs/screenshots/shop_decor.png" alt="Trang trí"><p align="center"><b>Trang trí:</b> mua đồ đặt trong quán</p></td>
+    <td width="50%" align="center"><img src="docs/screenshots/sell.png" alt="Chiều tối: bán hàng" width="100%"><br><b>Chiều tối: bán hàng</b><br><sub>Quán 10 bàn, có đồ trang trí</sub></td>
+    <td width="50%" align="center"><img src="docs/screenshots/clean_panel.png" alt="Dọn dẹp" width="100%"><br><b>Dọn dẹp</b><br><sub>Dọn bàn, nhặt rác, lau sàn</sub></td>
   </tr>
   <tr>
-    <td><img src="docs/screenshots/shop_weapons.png" alt="Vũ khí"><p align="center"><b>Vũ khí:</b> chọn 1 món để cầm đi săn</p></td>
-    <td><img src="docs/screenshots/shop_mount.png" alt="Thú cưỡi"><p align="center"><b>Thú cưỡi:</b> trâu nước đánh cùng</p></td>
+    <td width="50%" align="center"><img src="docs/screenshots/shop.png" alt="Cửa hàng" width="100%"><br><b>Cửa hàng</b><br><sub>2 nhóm: Quán lẩu và Đi săn</sub></td>
+    <td width="50%" align="center"><img src="docs/screenshots/shop_decor.png" alt="Trang trí" width="100%"><br><b>Trang trí</b><br><sub>Mua đồ đặt trong quán</sub></td>
   </tr>
   <tr>
-    <td><img src="docs/screenshots/clean_panel.png" alt="Dọn dẹp"><p align="center"><b>Dọn dẹp</b> bàn, rác, vũng nước</p></td>
-    <td><img src="docs/screenshots/cover_630x500.png" alt="Ảnh bìa"><p align="center">Ảnh bìa trên itch.io</p></td>
+    <td width="50%" align="center"><img src="docs/screenshots/shop_weapons.png" alt="Vũ khí" width="100%"><br><b>Vũ khí</b><br><sub>Chọn 1 món để cầm đi săn</sub></td>
+    <td width="50%" align="center"><img src="docs/screenshots/shop_mount.png" alt="Thú cưỡi" width="100%"><br><b>Thú cưỡi</b><br><sub>Trâu nước đánh cùng đầu bếp</sub></td>
   </tr>
 </table>
 
