@@ -35,13 +35,15 @@
 | **Chiều tối · Bán** (3:15) | Xếp khách vào bàn, bưng lẩu, dọn bàn và sàn, giữ sao đánh giá |
 
 Cuối ngày tổng kết **KPI**: không đạt là thua, đạt thì vào **cửa hàng** rồi sang ngày mới — KPI tăng dần theo doanh thu.
+Lần đầu chơi sẽ vào **Ngày 0 hướng dẫn**: chơi thử trọn một ngày không có KPI, có mũi tên chỉ chỗ cần bấm, xong thì nhận 500k vốn khởi nghiệp.
 Chơi được bằng chuột trên máy tính và **cảm ứng trên điện thoại** (màn ngang).
 
 ## Tính năng
 
 - **Đánh theo lượt (ATB theo tốc độ):** 20 loại quái rau củ có nội tại riêng (độc, nổ, hồi máu, cuộn tròn…), Boss rơi **nguyên liệu hoàng kim** giá gấp 3, chế độ Tự đánh và tua x2.
-- **Đòn đánh có lực:** sát thương hiện đúng lúc chạm, hitstop khựng hình, rung màn, nháy trắng, bẹp người, quái báo trước đòn (chớp đỏ + "!"), quái gục vỡ thành hạt pixel. Mỗi chiêu một kiểu: muôi gõ ra sao, Cắt thái vệt chém chữ X, Hất lẩu ném giọt lẩu. Boss gục có impact frame và quay chậm.
-- **Chữ pixel tự vẽ:** mọi chữ in hoa (tên buổi, nút, HUD, số sát thương, Game Over) dùng font pixel tiếng Việt đủ dấu do nhóm vẽ bằng code, mỗi buổi một bảng màu.
+- **Đòn đánh có lực:** sát thương hiện đúng lúc chạm, hitstop khựng hình, rung màn, nháy trắng, bẹp người, quái báo trước đòn (chớp đỏ + "!"), quái gục vỡ thành hạt pixel. Mỗi chiêu một kiểu: muôi gõ ra sao, Thái lát vệt chém chữ X, Hất lẩu ném giọt lẩu. Boss gục có impact frame và quay chậm.
+- **Toàn bộ là pixel:** chữ thường dùng font **Ark Pixel 12px** (đủ dấu tiếng Việt, tắt khử răng cưa cho nét sắc); chữ in hoa (tên buổi, nút, HUD, số sát thương, Game Over) dùng font pixel do nhóm vẽ bằng code, mỗi buổi một bảng màu. HUD, hộp xác nhận và menu tạm dừng làm bằng bảng gỗ pixel; mua nâng cấp hay đóng dấu sổ tổng kết có hạt pixel bung ra.
+- **Hướng dẫn có hình:** Ngày 0 chơi thử không KPI, mũi tên gợi ý trong lúc chơi; bảng **Cách chơi** mỗi buổi là các thẻ ảnh chụp từ game thật, có khung chỉ đúng chỗ cần bấm (mở lại được trong menu tạm dừng).
 - **Sơ chế bằng thao tác chạm / kéo** (rửa, thái, lột, lăn viên, xiên…): mỗi bước một ô màu, cuối lượt ra **Kém / Thường / Thượng hạng** với huy chương và chữ pixel riêng. Thượng hạng nấu nước cốt nhanh hơn 15%, đồ nhúng bán đắt hơn 20%; Kém chậm hơn 10%, rẻ hơn 15%.
 - **Cửa hàng 2 nhóm:**
   - **Quán lẩu:** Bếp (nồi, bếp, nhân viên, kho lạnh) · Quán (nội thất, thêm bàn, phí phục vụ) · **Trang trí**
@@ -49,8 +51,8 @@ Chơi được bằng chuột trên máy tính và **cảm ứng trên điện t
 - **Vũ khí:** Muôi canh, Dao phay, Xiên nướng, Chảo gang, Dao bầu hoàng kim — mua một lần, chọn 1 cái để cầm, mỗi món một kiểu (mạnh, nhanh, chí mạng).
 - **Thú cưỡi:** Trâu nước đánh cùng đầu bếp và đứng trước chịu đòn, mạnh dần theo cấp.
 - **Trang trí quán:** 17 món cho 6 chỗ (đồng hồ, tranh, kệ, mèo thần tài, góc quán, trên cửa), đặt món nào thấy món đó trong quán, mỗi món cộng tip.
-- **Quán sống động:** nhóm khách 1–6 người, bàn tròn 6 ghế, sự kiện khách đặc biệt, dọn bàn / quét rác / lau sàn, mặc cả khi hết món, **bảng Khách đang chờ** cạnh phải (từng nhóm, thanh kiên nhẫn, số bàn chờ món / đang ăn).
-- **Lưu tự động** sau mỗi ngày, bảng **Cách chơi** lần đầu vào mỗi buổi, **chuyển cảnh** bọt sôi với bầu trời theo giờ và tên buổi chữ pixel, mốc ngày 5/10/15 quái mạnh hơn.
+- **Quán sống động:** nhóm khách 1–6 người, bàn tròn 6 ghế, khách gọi cả 7 món săn rơi ra và **đồ hoàng kim** (giá x3), sự kiện khách đặc biệt, dọn bàn / quét rác / lau sàn (nâng cấp **nhân viên** thì có người phụ bưng lẩu và dọn), mặc cả khi hết món, **bảng Khách đang chờ** cạnh phải (từng nhóm, thanh kiên nhẫn, số bàn chờ món / đang ăn).
+- **Lưu tự động** sau mỗi ngày, **chuyển cảnh** bọt sôi với bầu trời theo giờ và tên buổi chữ pixel, mốc ngày 5/10/15 quái mạnh hơn.
 - **Độ khó tăng dần cho người mới:** ngày 1 khách tới thưa (12 giây một nhóm), mỗi ngày dày thêm, từ ngày 5 là 6 giây một nhóm; hết sạch lẩu thì quán tạm ngừng đón khách thay vì để khách vào rồi bỏ về.
 
 ## Ảnh chụp
@@ -58,7 +60,7 @@ Chơi được bằng chuột trên máy tính và **cảm ứng trên điện t
 <table>
   <tr>
     <td width="50%"><img src="docs/screenshots/hunt_map.png" alt="Chọn bụi cỏ để săn"><p align="center"><b>Sáng:</b> chọn bụi cỏ để săn</p></td>
-    <td width="50%"><img src="docs/screenshots/battle.png" alt="Trận đánh theo lượt"><p align="center"><b>Đánh theo lượt:</b> Cắt thái chém chữ X, số sát thương pixel</p></td>
+    <td width="50%"><img src="docs/screenshots/battle.png" alt="Trận đánh theo lượt"><p align="center"><b>Đánh theo lượt:</b> Thái lát chém chữ X, số sát thương pixel</p></td>
   </tr>
   <tr>
     <td><img src="docs/screenshots/battle_crit.png" alt="Chí mạng"><p align="center"><b>Chí mạng:</b> hitstop, nháy trắng, số vàng</p></td>
@@ -78,11 +80,14 @@ Chơi được bằng chuột trên máy tính và **cảm ứng trên điện t
   </tr>
   <tr>
     <td><img src="docs/screenshots/clean_panel.png" alt="Dọn dẹp"><p align="center"><b>Dọn dẹp</b> bàn, rác, vũng nước</p></td>
-    <td><img src="docs/screenshots/cover_630x500.png" alt="Ảnh bìa"><p align="center">Ảnh bìa trên itch.io</p></td>
+    <td><img src="docs/screenshots/how_to_play.png" alt="Cách chơi"><p align="center"><b>Cách chơi:</b> thẻ ảnh chụp, khung chỉ chỗ cần bấm</p></td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center"><img src="docs/screenshots/cover_630x500.png" alt="Ảnh bìa" width="50%"><p align="center">Ảnh bìa trên itch.io</p></td>
   </tr>
 </table>
 
-<sub>Ảnh chụp ở Ngày 8, đã nâng cấp bàn, bếp, nhân viên, nội thất và đặt đồ trang trí.</sub>
+<sub>Ảnh chụp ở Ngày 8, đã nâng cấp bàn, bếp, nhân viên, nội thất và đặt đồ trang trí. Chụp lại bằng `tools/capture_readme_shots.gd`.</sub>
 
 **Nhóm:** Lê Thiên Hạo · Đỗ Hoàng Hải · Nguyễn Ngọc Minh Tuấn
 
@@ -116,6 +121,8 @@ Asset bên ngoài phải ghi vào [`CREDITS.md`](CREDITS.md).
 ## Vòng lặp game
 
 ```
+Lần đầu: Ngày 0 hướng dẫn (đủ 3 buổi, không KPI) → nhận 500k → Cửa hàng
+
 Menu → [Sáng: Săn 2:30] → [Trưa: Nấu 4:30] → [Chiều tối: Bán 3:15] → Tổng kết KPI
                 ↑                                                   │
                 └──────────────── Cửa hàng ←── đạt ─────────────────┤
@@ -132,13 +139,14 @@ Menu → [Sáng: Săn 2:30] → [Trưa: Nấu 4:30] → [Chiều tối: Bán 3:1
 | `scenes/hunt/combat/` | `Battle` (ATB theo tốc đánh), `Combatant`, `Passive`, `StatusEffect` |
 | `scenes/hunt/combat/passives/` | Nội tại từng quái |
 | `scenes/hunt/ui/` | Giao diện trận: `BattleJuice` (hitstop, rung màn, zoom, impact frame), `FxParticles`, `DamageNumber`, `HuntFX` |
-| `scenes/common/` | HUD, nút pixel (`PixelButton`), menu tạm dừng, cài đặt, bảng Cách chơi, `DecorArt` (vẽ đồ trang trí) |
+| `scenes/common/` | HUD, nút pixel (`PixelButton`), menu tạm dừng, cài đặt, bảng Cách chơi (`HowToPlay`), mũi tên gợi ý (`TutorialPointer`), hạt pixel (`ParticleBurst`), chuyển cảnh, `DecorArt` (vẽ đồ trang trí) |
 | `scenes/shop/`, `cook/`, `sell/`, `hunt/` | Cửa hàng, bếp, quán, đi săn |
-| `assets/` | Hình, âm thanh, font (Be Vietnam Pro: có dấu tiếng Việt, dùng làm font mặc định) |
+| `assets/` | Hình, âm thanh, font (Ark Pixel 12px: đủ dấu tiếng Việt, font mặc định của project) |
 | `assets/fonts/pixel_title/` | Font pixel chữ in hoa tự vẽ (`make_pixel_title_font.py`). Dùng: `PixelTitle.style(nút_hoặc_nhãn, cỡ_chữ)` |
 | `assets/sprites/fx/make_combat_fx.py` | Vẽ hiệu ứng chiến đấu pixel (tia chạm, vệt chém, vòng xung kích...) |
 | `tools/build_web.sh` | Export bản Web và push lên itch.io |
-| `tools/make_cover.py`, `make_shop_icons.py` | Vẽ ảnh bìa itch và icon pixel cửa hàng |
+| `tools/make_*.py` | Vẽ ảnh pixel bằng code: ảnh bìa itch (`make_cover`), logo (`make_title_logo`), icon cửa hàng, nền menu, sổ tổng kết, hoạt ảnh nhân vật, lớp cửa sổ |
+| `tools/capture_tutorial_shots.gd`, `capture_readme_shots.gd` | Chụp ảnh từ game thật cho bảng Cách chơi và cho README |
 
 **Thêm dữ liệu mới:** tạo `.tres` (chuột phải → New Resource → chọn class), rồi thêm vào `autoload/database.gd`.
 
